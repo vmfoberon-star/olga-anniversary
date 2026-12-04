@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Юбилей Ольги. 25 лет работы в России и 25 лет работы в Израиле.">
+<meta name="theme-color" content="#20281f">
+<title>Ольга · 25 + 25</title>
+<style>
+:root{color-scheme:light;--ink:#222b22;--paper:#f6f0e3;--gold:#e9c589;--rust:#984626;--green:#20281f;--line:#c9bdab}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--paper);color:var(--ink);font:1.05rem/1.55 system-ui,sans-serif}
+a{color:inherit;text-underline-offset:.3em}
+a:focus-visible{outline:3px solid currentColor;outline-offset:5px}
+h1,h2,p{margin:0}
+h1,h2,.numbers,.chapter-number{font-family:Georgia,serif;font-weight:400;line-height:1}
+.wrap{width:min(88%,76rem);margin-inline:auto}
+.cover{background:var(--green);color:var(--paper);overflow:hidden}
+.top{display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;padding:1.35rem 0;border-bottom:1px solid #ffffff35}
+.brand{color:var(--gold);font:1.45rem Georgia,serif;text-decoration:none}
+nav{display:flex;gap:clamp(.85rem,3vw,2rem);flex-wrap:wrap;font-size:.91rem}
+nav a{text-decoration:none}
+nav a:hover{text-decoration:underline}
+.hero{padding:clamp(4rem,9vw,8rem) 0;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:2.7rem}
+.label{text-transform:uppercase;letter-spacing:.16em;font-size:.875rem;font-weight:650;color:var(--rust)}
+.cover .label{color:var(--gold)}
+h1{font-size:clamp(3.4rem,7.5vw,7.4rem);margin:.3em 0 .18em;letter-spacing:-.045em}
+.intro{max-width:27rem;font-size:clamp(1.1rem,2vw,1.32rem)}
+.cta{display:inline-block;margin-top:1.65rem;padding:.72rem 1.25rem;border:1px solid var(--gold);color:var(--gold);text-decoration:none}
+.cta:hover{background:var(--gold);color:var(--green)}
+.art{position:relative;isolation:isolate;min-height:clamp(16rem,36vw,32rem);display:grid;place-items:center;overflow:hidden;text-align:center;background:radial-gradient(ellipse at center,#626142 0%,#41472e 45%,#283125 85%);border:1px solid #d2b27780}
+.art::before,.art::after{content:"";position:absolute;z-index:-1;width:85%;aspect-ratio:1;border:1px solid #e9c58960;border-radius:50%;transform:translateX(-24%);box-shadow:0 0 0 1.2rem #e9c58914,0 0 0 2.4rem #e9c58915,0 0 0 3.6rem #e9c58913}
+.art::after{transform:translateX(24%)}
+.numbers{font-size:clamp(3.7rem,8vw,8rem);color:var(--gold);letter-spacing:-.07em;white-space:nowrap;text-shadow:0 2px 25px #20281f}
+.numbers span{font-size:.55em;vertical-align:16%;margin:0 .14em}
+.chapters{padding:clamp(3rem,7vw,6rem) 0}
+.chapter{display:grid;grid-template-columns:minmax(8rem,.8fr) minmax(0,1fr);gap:clamp(1.5rem,6vw,6rem);align-items:center;padding:clamp(2rem,5vw,4rem) 0;border-top:1px solid var(--line)}
+.chapter:last-child{border-bottom:1px solid var(--line)}
+.panel{position:relative;overflow:hidden;display:grid;place-items:center;min-height:14rem;background:#e9d5b2;color:#703721}
+.panel::before{content:"";position:absolute;inset:10%;border:1px solid currentColor;opacity:.32}
+.israel .panel{background:#304d46;color:#f6ddb0}
+.chapter-number{font-size:clamp(4.7rem,11vw,9rem)}
+.chapter-number span{font:1rem system-ui,sans-serif}
+h2{font-size:clamp(2.5rem,5vw,4.8rem);margin:.17em 0 .3em}
+.chapter p:last-child{max-width:30rem}
+.closing{background:#eaddc7;text-align:center;padding:clamp(3.5rem,8vw,7rem) 0}
+.closing p:last-child{max-width:33rem;margin-inline:auto;font-size:1.16rem}
+footer{padding:1.25rem 0;font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+@media(max-width:700px){.hero,.chapter{grid-template-columns:1fr}.hero{gap:2rem}.chapter .panel{min-height:11rem}.numbers{font-size:clamp(4rem,14vw,6.6rem)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body id="top">
+<header class="cover">
+  <div class="wrap">
+    <div class="top">
+      <a class="brand" href="#top">Ольга</a>
+      <nav aria-label="Разделы сайта"><a href="#russia">Россия</a><a href="#israel">Израиль</a><a href="#tribute">Посвящение</a></nav>
+    </div>
+    <div class="hero">
+      <div>
+        <p class="label">Юбилей Ольги</p>
+        <h1>50 лет работы</h1>
+        <p class="intro">25 лет в России и 25 лет в Израиле.</p>
+        <a class="cta" href="#russia">Начать с первой главы</a>
+      </div>
+      <div class="art" aria-hidden="true"><div class="numbers">25 <span>+</span> 25</div></div>
+    </div>
+  </div>
+</header>
+<main>
+  <div class="wrap chapters">
+    <section class="chapter" id="russia" aria-labelledby="russia-title">
+      <div class="panel" aria-hidden="true"><div class="chapter-number">25 <span>лет</span></div></div>
+      <div><p class="label">Первая глава</p><h2 id="russia-title">Россия</h2><p>Первые 25 лет профессионального пути Ольги прошли в России. Рабочих кадров этого времени сохранилось мало. Эту главу со временем смогут дополнить воспоминания самой Ольги и тех, кто работал рядом с ней.</p></div>
+    </section>
+    <section class="chapter israel" id="israel" aria-labelledby="israel-title">
+      <div class="panel" aria-hidden="true"><div class="chapter-number">25 <span>лет</span></div></div>
+      <div><p class="label">Вторая глава</p><h2 id="israel-title">Израиль</h2><p>Следующие 25 лет Ольга работала в Израиле. Вместе с российской главой это полвека профессионального пути.</p></div>
+    </section>
+  </div>
+  <section class="closing" id="tribute" aria-labelledby="tribute-title">
+    <div class="wrap"><h2 id="tribute-title">Ольга, с юбилеем!</h2><p>Пусть в этот день рядом будут те, с кем хочется вспомнить эти годы и разделить радость юбилея.</p></div>
+  </section>
+</main>
+<footer><div class="wrap"><span>Юбилейный сайт Ольги</span><a href="#top">К началу страницы</a></div></footer>
+</body>
+</html>
