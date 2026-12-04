@@ -44,6 +44,12 @@ h1{font-size:clamp(3.4rem,7.5vw,7.4rem);margin:.3em 0 .18em;letter-spacing:-.045
 .chapter-number span{font:1rem system-ui,sans-serif}
 h2{font-size:clamp(2.5rem,5vw,4.8rem);margin:.17em 0 .3em}
 .chapter p:last-child{max-width:30rem}
+.timeline{list-style:none;margin:1.65rem 0 0;padding:0;border-left:1px solid var(--line)}
+.timeline li{position:relative;padding:0 0 1.35rem 1.35rem}
+.timeline li:last-child{padding-bottom:0}
+.timeline li::before{content:"";position:absolute;left:-.28rem;top:.55rem;width:.5rem;height:.5rem;background:var(--rust);border-radius:50%}
+.timeline strong{display:block;margin-bottom:.25rem;color:var(--rust);font-size:.9rem}
+.chapter p+p{margin-top:1rem}
 .closing{background:#eaddc7;text-align:center;padding:clamp(3.5rem,8vw,7rem) 0}
 .closing p:last-child{max-width:33rem;margin-inline:auto;font-size:1.16rem}
 footer{padding:1.25rem 0;font-size:.9rem}
@@ -62,8 +68,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
     <div class="hero">
       <div>
         <p class="label">Юбилей Ольги</p>
-        <h1>50 лет работы</h1>
-        <p class="intro">25 лет в России и 25 лет в Израиле.</p>
+        <h1>Вся жизнь<br>с музыкой</h1>
+        <p class="intro">50 лет преподавания. 25 лет в России и 25 лет в Израиле.</p>
         <a class="cta" href="#russia">Начать с первой главы</a>
       </div>
       <div class="art" aria-hidden="true"><div class="numbers">25 <span>+</span> 25</div></div>
@@ -74,11 +80,24 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
   <div class="wrap chapters">
     <section class="chapter" id="russia" aria-labelledby="russia-title">
       <div class="panel" aria-hidden="true"><div class="chapter-number">25 <span>лет</span></div></div>
-      <div><p class="label">Первая глава</p><h2 id="russia-title">Россия</h2><p>Первые 25 лет профессионального пути Ольги прошли в России. Рабочих кадров этого времени сохранилось мало. Эту главу со временем смогут дополнить воспоминания самой Ольги и тех, кто работал рядом с ней.</p></div>
+      <div>
+        <p class="label">Первая глава</p>
+        <h2 id="russia-title">Россия</h2>
+        <ol class="timeline" aria-label="Учёба и работа Ольги в России">
+          <li><strong><time datetime="1964">1964</time> · Челябинск</strong>Ольга поступила в музыкальную школу № 4, где семь лет училась по классу скрипки.</li>
+          <li><strong>Музыкальное училище</strong>После школы Ольга четыре года училась на теоретическом отделении музыкального училища.</li>
+          <li><strong>1975–2000 · Музыкальная школа № 4</strong>В 1975 году Ольга вернулась в свою музыкальную школу педагогом-теоретиком. Она преподавала там 25 лет и параллельно с работой училась на теоретическом отделении Свердловской консерватории.</li>
+        </ol>
+      </div>
     </section>
     <section class="chapter israel" id="israel" aria-labelledby="israel-title">
       <div class="panel" aria-hidden="true"><div class="chapter-number">25 <span>лет</span></div></div>
-      <div><p class="label">Вторая глава</p><h2 id="israel-title">Израиль</h2><p>Следующие 25 лет Ольга работала в Израиле. Вместе с российской главой это полвека профессионального пути.</p></div>
+      <div>
+        <p class="label">Вторая глава</p>
+        <h2 id="israel-title">Израиль</h2>
+        <p>В 2000 году вместо выхода на досрочную пенсию Ольга переехала в Израиль. На новом месте пришлось начинать с нуля. Музыка осталась частью её жизни.</p>
+        <p>В Израиле Ольга стала давать частные уроки фортепиано и теории музыки. Она продолжает преподавать и сегодня.</p>
+      </div>
     </section>
   </div>
   <section class="closing" id="tribute" aria-labelledby="tribute-title">
