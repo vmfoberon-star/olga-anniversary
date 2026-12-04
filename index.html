@@ -6,6 +6,9 @@
 <meta name="description" content="Юбилей Ольги Фронтон. 25 лет работы в России и 25 лет работы в Израиле.">
 <meta name="theme-color" content="#20281f">
 <title>Ольга Фронтон · 25 + 25</title>
+<link rel="alternate" hreflang="ru" href="index.html">
+<link rel="alternate" hreflang="he" href="he.html">
+<link rel="alternate" hreflang="en" href="en.html">
 <style>
 :root{color-scheme:light;--ink:#222b22;--paper:#f6f0e3;--gold:#e9c589;--rust:#984626;--green:#20281f;--line:#c9bdab}
 *,*::before,*::after{box-sizing:border-box}
@@ -44,10 +47,10 @@ h1{font-size:clamp(3.4rem,7.5vw,7.4rem);margin:.3em 0 .18em;letter-spacing:-.045
 .chapter-number span{font:1rem system-ui,sans-serif}
 h2{font-size:clamp(2.5rem,5vw,4.8rem);margin:.17em 0 .3em}
 .chapter p:last-child{max-width:30rem}
-.timeline{list-style:none;margin:1.65rem 0 0;padding:0;border-left:1px solid var(--line)}
-.timeline li{position:relative;padding:0 0 1.35rem 1.35rem}
+.timeline{list-style:none;margin:1.65rem 0 0;padding:0;border-inline-start:1px solid var(--line)}
+.timeline li{position:relative;padding-block:0 1.35rem;padding-inline:1.35rem 0}
 .timeline li:last-child{padding-bottom:0}
-.timeline li::before{content:"";position:absolute;left:-.28rem;top:.55rem;width:.5rem;height:.5rem;background:var(--rust);border-radius:50%}
+.timeline li::before{content:"";position:absolute;inset-inline-start:-.28rem;top:.55rem;width:.5rem;height:.5rem;background:var(--rust);border-radius:50%}
 .timeline strong{display:block;margin-bottom:.25rem;color:var(--rust);font-size:.9rem}
 .chapter p+p{margin-top:1rem}
 .closing{background:#eaddc7;text-align:center;padding:clamp(3.5rem,8vw,7rem) 0}
@@ -56,6 +59,8 @@ footer{padding:1.25rem 0;font-size:.9rem}
 footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
 @media(max-width:700px){.hero,.chapter{grid-template-columns:1fr}.hero{gap:2rem}.chapter .panel{min-height:11rem}.numbers{font-size:clamp(4rem,14vw,6.6rem)}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+.languages{gap:.35rem}.languages a{padding:.25rem .55rem;border:1px solid transparent}.languages a[aria-current=page]{border-color:var(--gold);color:var(--gold)}
+[dir=rtl] .numbers{direction:ltr}
 </style>
 </head>
 <body id="top">
@@ -64,6 +69,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
     <div class="top">
       <a class="brand" href="#top">Ольга Фронтон</a>
       <nav aria-label="Разделы сайта"><a href="#russia">Россия</a><a href="#israel">Израиль</a><a href="#tribute">Посвящение</a></nav>
+      <nav class="languages" aria-label="Язык сайта"><a href="index.html" lang="ru" hreflang="ru" aria-current="page">Русский</a><a href="he.html" lang="he" hreflang="he">עברית</a><a href="en.html" lang="en" hreflang="en">English</a></nav>
     </div>
     <div class="hero">
       <div>
